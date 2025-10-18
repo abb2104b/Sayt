@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aloqa - Klinika</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">KM</div>
+      <div><strong>Klinika</strong></div>
+    </div>
+    <nav>
+      <a href="index.html" class="btn secondary">Bosh sahifa</a>
+      <a href="doctors.html" class="btn secondary">Shifokorlar</a>
+      <a href="services.html" class="btn secondary">Xizmatlar</a>
+      <a href="contact.html" class="btn">Aloqa</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Biz bilan bog‘laning</h2>
+    <div class="card">
+      <p><strong>Telefon:</strong> +998 90 123 45 67</p>
+      <p><strong>Email:</strong> info@klinika.uz</p>
+      <p><strong>Manzil:</strong> Toshkent shahri, Chilonzor tumani, 12-kvartal</p>
+    </div>
+    <div class="card">
+      <h3>Online aloqa</h3>
+      <form>
+        <input type="text" placeholder="Ismingiz" required style="width:100%;padding:10px;margin:8px 0;" />
+        <input type="email" placeholder="Email" required style="width:100%;padding:10px;margin:8px 0;" />
+        <textarea placeholder="Xabar..." required style="width:100%;padding:10px;margin:8px 0;"></textarea>
+        <button class="btn" type="submit">Yuborish</button>
+      </form>
+    </div>
+  </section>
+
+  <footer><p>© <span id="year"></span> Klinika</p></footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shifokorlar - Klinika</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">KM</div>
+      <div><strong>Klinika</strong></div>
+    </div>
+    <nav>
+      <a href="index.html" class="btn secondary">Bosh sahifa</a>
+      <a href="doctors.html" class="btn">Shifokorlar</a>
+      <a href="services.html" class="btn secondary">Xizmatlar</a>
+      <a href="contact.html" class="btn secondary">Aloqa</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Bizning shifokorlarimiz</h2>
+    <div class="card"><h3>Dr. Shoqosimov</h3><p>Hijoma va umumiy terapiya bo‘yicha mutaxassis.</p></div>
+    <div class="card"><h3>Dr. Karimova</h3><p>Ayollar va bolalar uchun massaj bo‘yicha mutaxassis.</p></div>
+    <div class="card"><h3>Dr. Aliyev</h3><p>Keramika va zamonaviy davolash usullari bo‘yicha mutaxassis.</p></div>
+  </section>
+
+  <footer><p>© <span id="year"></span> Klinika</p></footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>

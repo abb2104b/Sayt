@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Klinika — Sog'lik Markazi</title>
+  <meta name="description" content="Klinika — Online qabul, shifokorlar ro'yxati, xizmatlar va aloqa." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">KM</div>
+      <div><strong>Klinika</strong></div>
+    </div>
+    <nav>
+      <a href="index.html" class="btn">Bosh sahifa</a>
+      <a href="doctors.html" class="btn secondary">Shifokorlar</a>
+      <a href="services.html" class="btn secondary">Xizmatlar</a>
+      <a href="contact.html" class="btn secondary">Aloqa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Ismly klinika — Tez, ishonchli va zamonaviy tibbiy xizmat</h1>
+        <p class="lead">Online qabul, shifokorlar ro'yxati, tezkor maslahat va qulay to'lov usullari. Siz uchun 24/7 yordamiz.</p>
+        <div class="ctas">
+          <a href="doctors.html" class="btn">Shifokorlar bilan tanishing</a>
+          <a href="contact.html" class="btn secondary">Aloqa</a>
+        </div>
+      </div>
+      <aside class="hero-right">
+        <img src="clinic.jpg" alt="Klinika" style="border-radius:12px;width:100%;max-width:420px;" />
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="muted">© <span id="year"></span> Klinika. Barcha huquqlar himoyalangan.</div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

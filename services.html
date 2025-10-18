@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Xizmatlar - Klinika</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">KM</div>
+      <div><strong>Klinika</strong></div>
+    </div>
+    <nav>
+      <a href="index.html" class="btn secondary">Bosh sahifa</a>
+      <a href="doctors.html" class="btn secondary">Shifokorlar</a>
+      <a href="services.html" class="btn">Xizmatlar</a>
+      <a href="contact.html" class="btn secondary">Aloqa</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Xizmatlarimiz</h2>
+    <div class="card"><h3>Hijama</h3><p>Qadimiy davolash usuli orqali sog‘lig‘ingizni yaxshilash.</p></div>
+    <div class="card"><h3>Zuluk qo‘yish</h3><p>Tabiiy zuluk bilan qon aylanishini yaxshilash.</p></div>
+    <div class="card"><h3>Keramika</h3><p>Estetik va tibbiy xizmatlarning kombinatsiyasi.</p></div>
+    <div class="card"><h3>Ayollar va bolalar uchun massaj</h3><p>Oyoq, bel va orqa massajlari, qulay muhitda.</p></div>
+    <div class="card"><h3>Erkaklar uchun zuluk</h3><p>Maxsus davolash usuli orqali sog‘liqni yaxshilash.</p></div>
+  </section>
+
+  <footer><p>© <span id="year"></span> Klinika</p></footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
